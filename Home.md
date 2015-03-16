@@ -15,10 +15,16 @@ HonSSH will sit between an attacker and a honey pot, creating two separate SSH c
  * Application hooks to integrate your own output scripts. 
 
 ## Setup and Configuration
-[Config]
+[Config](https://github.com/tnich/honssh/wiki/Config)
 
 ## Deployment Guide
-[DeploymentGuide]
+[Deployment Guide](https://github.com/tnich/honssh/wiki/Deployment-Guide)
+
+## Advanced Networking
+[Advanced Networking](https://github.com/tnich/honssh/wiki/Advanced-Networking)
+
+## Password Spoofing
+[Password Spoofing](https://github.com/tnich/honssh/wiki/Password-Spoofing)
 
 ## Inspiration and Usage
 **Kippo**
