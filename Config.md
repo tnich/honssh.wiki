@@ -14,4 +14,4 @@ honsshctrl.sh is a shell script (provided by Black September) that runs HonSSH i
 
 You can also run it manually with more configuration options. For example, to run in the foreground use:
 
-    twistd -y honssh.tac -n
+    twistd -y honssh.tac -p honssh.pid -n
