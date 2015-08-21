@@ -10,7 +10,7 @@ Without HonSSH advanced networking functionality enabled the following scenario 
         | Internet |-------| HonSSH |-------| HoneyPot |
         \----------/       |--------|       |----------|`
     
-In the example above, the honey pot will always seen connections coming from 192.168.1.1 and not the attacker's IP address. This helps give away HonSSH as a honey pot system and is not desired.
+In the example above, the honey pot will always see connections coming from 192.168.1.1 and not the attacker's IP address. This helps give away HonSSH as a honey pot system and is not desired.
 
 ### With Advanced Networking Enabled
 HonSSH's Advanced Networking allows HonSSH to create fake IP addresses on the HonSSH box (using ip link and ip addr commands) and do NAT (using iptables) to make it look like all packets are coming from the attacker. Thus, this functionality requires privileges to run those commands or to be ran as root. 
