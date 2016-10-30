@@ -4,6 +4,7 @@
  * An Operating System (currently only tested on Ubuntu, Debian and OpenBSD)
  * Python 2.7
  * Twisted (python-twisted)
+ * Cryptography (python-cryptography)
  * Docker
  * Docker python (docker-py)
 
