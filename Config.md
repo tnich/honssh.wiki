@@ -15,3 +15,15 @@ honsshctrl.sh is a shell script (provided by Black September) that runs HonSSH i
 You can also run it manually with more configuration options. For example, to run in the foreground use:
 
     twistd -y honssh.tac -p honssh.pid -n
+
+# Troubleshooting
+## Error : `No module named honssh` after installed the requirements using pip
+Try adding the PYTHONPATH to the Linux vars:
+````
+export PYTHONPATH="$PYTHONPATH:/folder/to/honssh"
+````
+## The connection hangs and reply with no output
+1. Copy the SSH banner using telnet (example: `SSH-2.0-OpenSSH_6.7p1 Debian-5+deb8u3`):
+  * `telnet 127.0.0.1 22`
+  * `exit`
+2. Put it into the config file `honssh.cfg` at the var `ssh_banner =`.
