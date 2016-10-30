@@ -15,7 +15,8 @@ HonSSH will sit between an attacker and a honey pot, creating two separate SSH c
  * Application hooks to integrate your own output scripts. 
 
 ## Setup and Configuration
-[Config](https://github.com/tnich/honssh/wiki/Config)
+* Using a single machine : [static honeypot](https://github.com/tnich/honssh/wiki/Setup-using-single-static-machine)
+* Using Docker : [docker honeypot](https://github.com/tnich/honssh/wiki/Setup-using-Docker)
 
 ## Deployment Guide
 [Deployment Guide](https://github.com/tnich/honssh/wiki/Deployment-Guide)
