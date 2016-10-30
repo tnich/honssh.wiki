@@ -27,3 +27,8 @@ export PYTHONPATH="$PYTHONPATH:/folder/to/honssh"
   * `telnet 127.0.0.1 22`
   * `exit`
 2. Put it into the config file `honssh.cfg` at the var `ssh_banner =`.
+## Error : `no matching key exchange method found. Their offer: diffie-hellman-group1-sha1`
+Upgrade the requirements using pip:
+````
+pip install twisted cryptography --upgrade
+````
