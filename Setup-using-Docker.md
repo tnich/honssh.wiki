@@ -15,7 +15,8 @@
 2. Disable `HONEYPOT STATIC`: `enabled = false`
 3. Enable `HONEYPOT DOCKER`: `enabled = true`
 4. Enable both `pre-auth` and `post-auth`
-5. Set `image = ` to a Docker image that has sshd installed and running like [rastasheep/ubuntu-sshd:14.04](https://hub.docker.com/r/rastasheep/ubuntu-sshd/) [Dont forget to pull the image using `docker pull <image>`]
+5. Set `image = ` to a Docker image that has sshd installed and running like [rastasheep/ubuntu-sshd:14.04](https://hub.docker.com/r/rastasheep/ubuntu-sshd/) (Dont forget to pull the image using `docker pull <image>`)
+Tips: If you are using the example docker image, don't forget to change `launch_cmd` to another command because sshd is already running inside the container.
 6. Set `honey_port` to the port that the Openssh of the docker image is listening to.
 7. Start honssh using:
 ````
