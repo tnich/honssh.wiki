@@ -29,7 +29,9 @@ You can also run it manually with more configuration options. For example, to ru
     twistd -y honssh.tac -p honssh.pid -n
 
 # Troubleshooting
-## Error : `No module named honssh` after installed the requirements using pip
+## Error: `TypeError: generate_private_key() got an unexpected keyword argument 'backed'`
+Twisted developers made a typo from the 16.0.0 version, you have to replace the word `backed` to `backend` at the line 121 of the file `/usr/local/lib/python2.7/dist-packages/twisted/conch/scripts/ckeygen.py`.
+## Error: `No module named honssh` after installed the requirements using pip
 Try adding the PYTHONPATH to the Linux vars:
 ````
 export PYTHONPATH="$PYTHONPATH:/folder/to/honssh"
