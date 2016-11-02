@@ -7,6 +7,7 @@
  * Cryptography (python-cryptography)
  * Docker
  * Docker python (docker-py)
+ * GeoIP python (python-geoip)
 
 # Running
 1. Edit honssh.cfg to your liking
