@@ -8,6 +8,7 @@
  * Docker
  * Docker python (docker-py)
  * GeoIP python (python-geoip)
+ * service_identity python
 
 # Running
 1. Edit honssh.cfg to your liking
