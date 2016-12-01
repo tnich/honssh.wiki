@@ -11,6 +11,8 @@ HonSSH will sit between an attacker and a honey pot, creating two separate SSH c
  * A text based summary of an attackers session is captured in a text file.
  * Sessions can be viewed or hijacked in real time (again thanks to Kippo) using the management telnet interface. 
  * Downloads a copy of all files transferred through wget or scp. 
+ * Can use docker to spin up new honeypots and reuse them on ip basis.
+ * Saves all modifications made to the docker container by using filesystem watcher.
  * Advanced networking feature to spoof attackers IP addresses between HonSSH and the honeypot.
  * Application hooks to integrate your own output scripts. 
 
